@@ -1,0 +1,1 @@
+de 2 warmte sensoren bevinden zich zowel binnen als buiten het vogelhuis, deze kunnen we bekijken door naar een Website te surfen
