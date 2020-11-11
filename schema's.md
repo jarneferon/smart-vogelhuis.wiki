@@ -1,0 +1,2 @@
+hier zien we hoe we de camera aansluiten:
+het is een simpele plug and play.![](https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.arducam.com%2Fraspberry-pi-camera-pinout%2F&psig=AOvVaw1ITB1hyAW7Diru6Vbxxbe1&ust=1605184898478000&source=images&cd=vfe&ved=0CA0QjhxqFwoTCJCwsfTB-uwCFQAAAAAdAAAAABAD)
