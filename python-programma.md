@@ -1,0 +1,3 @@
+een bewegingssensor detecteert wanneer er een vogel binnen vliegt, de camera begint met filmen tot er geen beweging meer is, wanneer er langer dan 5 minuten beweging is stopt de camera met filmen en begint daarna opnieuw, zo blijven de video's kort.
+de video's worden opgeslagen in de ownCloud.
+het programma pythonscript.py draait continu op de raspberry en zal starten bij het opstarten van de raspberry.
